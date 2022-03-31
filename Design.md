@@ -7,4 +7,9 @@ Hi, my name is \_\_\_\_\_\_\_\_\_\_\_\_ and I would like to talk to you about \_
 
 ***
 
-I would also like my website to look close to professional, so if you could help me, 
+Then it would have a button below that, when tapped, would send the whole message to my email.
+
+***
+
+I would also like my website to look close to professional, so if you could help me, [@benholmen](https://github.com/benholmen), that would be nice. 
+I also want a blog page. This would be very nice.
